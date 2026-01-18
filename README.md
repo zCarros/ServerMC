@@ -1,0 +1,2 @@
+# ServerMC
+Server Minecraft
